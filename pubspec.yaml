@@ -17,19 +17,19 @@ dependencies:
     sdk: flutter
 
   intl: ^0.20.2
-  http: ^1.6.0
-  permission_handler: ^13.0.2
+  http: ^1.7.0
+  permission_handler: ^13.1.1
   flutter_localizations:
     sdk: flutter
   shared_preferences: ^2.5.6
-  provider: ^6.1.5
+  provider: ^6.1.6
   package_info_plus: ^10.2.2
   url_launcher: ^6.3.3
-  geolocator: ^14.1.2
+  geolocator: ^14.2.0
   connectivity_plus: ^7.2.0
   dynamic_color: ^2.1.0
-  restart_app: ^1.10.2
-  material_ui: ^1.11.0
+  restart_app: ^1.11.0
+  material_ui: ^1.14.0
 
 dev_dependencies:
   flutter_test:
